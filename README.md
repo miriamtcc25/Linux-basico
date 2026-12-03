@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./linux_logofotito.jpg" alt="Linux" width="650">
+![img linux](img/linux_logofotito.jpg)
 
 # Linux Básico
 
