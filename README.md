@@ -15,6 +15,7 @@
 1. [Introducción a Linux](./1.md)
 2. [Resumen de comandos básicos de Linux](./2.md)
 3. [Práctica 1 · Repaso de Linux](3.md)
+4. [Práctica 3: Estudio de Rocky Linux](4.md)
 
 ---
 
