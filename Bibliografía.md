@@ -4,8 +4,6 @@
 
 **Fuentes para el estudio de Linux básico y administración de sistemas**
 
-<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="GIF relacionado con tecnología" width="320">
-&nbsp;&nbsp;&nbsp;
 <img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" alt="GIF relacionado con informática" width="320">
 
 </div>
